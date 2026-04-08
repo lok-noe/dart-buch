@@ -1,0 +1,128 @@
+---
+slug: /
+sidebar_position: 1
+---
+
+# Willkommen zum Dart Buch
+:::info
+**Dart** ist eine Programmiersprache, die von Google entwickelt wird.<br />
+Die neueste Version ist die Version **3.11**.
+:::
+
+:::tip
+Die offizielle **Dokumentation** auf englisch findest du unter https://dart.dev/language.<br />
+:::
+
+## Code
+<hr />
+
+### DartPad
+:::info
+Zum **Schreiben** und **Ausführen** des Prorammcodes verwenden wir [DartPad](https://dartpad.dev/)<br />
+:::
+
+:::note
+Klicke in DartPad in der Navigationsleiste oben auf <img 
+  src={require('./img/dartpad-create.png').default} 
+  alt="Create" 
+  className='inline-img'
+  style={{ width: '10%', borderRadius: '10px', boxShadow: '0 4px 8px rgba(0,0,0,0.2)' }} 
+/>
+
+
+
+Und wähle dann <img 
+  src={require('./img/dartpad-dart-snippet.png').default} 
+  alt="Snippet" 
+  className='inline-img'
+  style={{ width: '20%', borderRadius: '10px', boxShadow: '0 4px 8px rgba(0,0,0,0.2)' }} 
+/> aus.
+:::
+
+
+### Codefenster
+:::info
+Es erscheint im **Codefenster** unterhalb der Buttons folgender Programmcode
+:::
+
+```dart showLineNumbers
+void main() {
+    for (var i = 0; i < 10; i++) {
+        print('hello ${i + 1}');
+    }
+}
+``` 
+### Zeilen löschen
+:::note
+Nun entferne folgende markierte Zeilen:
+:::
+
+```dart
+void main() {
+  // removed-line
+  for (var i = 0; i < 10; i++) {
+    // removed-line
+    print('hello ${i + 1}');
+  // removed-line
+  }
+}
+```
+
+Danach sollte der Code wie folgt aussehen
+```dart showLineNumbers
+void main() {
+
+}
+```
+:::info
+Das ist der Einstiegspunkt eines Dart Programms.
+Wenn Dart die `main()` Funktion nicht findet, startet das Programm nicht.
+:::
+
+### Terminal
+Um mit dem Code etwas ausgeben zu können, (im Allgemeinen in einer [Terminalemulation](https://de.wikipedia.org/wiki/Terminal_(Apple)) 
+bzw. Terminal oder auch Konsole genannt) verwenden wir folgendes Konstrukt.
+```dart
+void main() {
+  // added-line
+  print('Das ist Peter');
+}
+```
+:::note
+Die musst die grüne Zeile hinzufügen.
+:::
+
+### Run
+
+:::note
+Klicke nun auf <img 
+  src={require('./img/dartpad-run.png').default} 
+  alt="Run" 
+  className='inline-img'
+  style={{ width: '10%', borderRadius: '10px', boxShadow: '0 4px 8px rgba(0,0,0,0.2)' }} 
+/>
+:::
+
+:::info
+Es erscheint im rechten Fenster, dem Terminal von DartPad, nach einer kurzen Wartezeit,
+folgende Ausgabe:
+:::
+
+```bash
+Das ist Peter
+```
+### Ausdruck
+:::info
+`Das ist Peter'` ist ein **Ausdruck**. Dieser hat einen Wert, den Text, Der Text ist vom **Datentyp** `String`.
+:::
+
+### Anweisung
+:::info
+`print('Das ist Peter');` ist eine **Anweisung**. Eine **Anweisung** wird immer mit einem `;` beendet.
+:::
+
+:::warning
+Fehlt das `;` am Ende der **Anweisung**, weiß Dart nicht, wann die Anweisung beendet ist
+und erzeugt einen Fehler.
+:::
+```

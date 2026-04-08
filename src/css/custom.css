@@ -1,0 +1,64 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+--ifm-color-primary: #02569B; 
+  --ifm-color-primary-dark: #024d8c;
+  --ifm-color-primary-darker: #024984;
+  --ifm-color-primary-darkest: #013c6d;
+  --ifm-color-primary-light: #025fa9;
+  --ifm-color-primary-lighter: #0263b1;
+  --ifm-color-primary-lightest: #0271ca;
+  
+  /* Optional: Ein hellerer Hintergrund für den aktiven Menüpunkt */
+  --ifm-menu-color-active: var(--ifm-color-primary);
+  --ifm-hover-overlay: rgba(2, 86, 155, 0.05);
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #25c2a0;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Rot für gelöschte Zeilen */
+.code-block-removed-line {
+  background-color: rgba(255, 0, 0, 0.2);
+  display: block;
+}
+
+/* Grün für neue Zeilen */
+.code-block-added-line {
+  background-color: rgba(0, 255, 0, 0.15);
+  display: block;
+}
+
+.code-block-modified-line {
+  background-color: rgba(0, 100, 255, 0.2); /* Ein schönes Blau */
+  display: block;
+}
+
+code {
+  color: var(--ifm-color-primary); /* Nutzt dein definiertes Flutter-Blau */
+  background-color: rgba(2, 86, 155, 0.1); /* Ein ganz leichter blauer Schimmer im Hintergrund */
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+}
+
+.inline-img {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 4px; /* Ein bisschen Abstand links und rechts */
+}

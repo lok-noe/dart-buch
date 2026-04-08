@@ -1,0 +1,146 @@
+---
+sidebar_position: 2
+---
+
+# Variablen
+
+### Code Erweiterung
+:::note
+Füge nun eine weitere `print()` **Anweisung** hinzu.
+:::
+```dart
+void main() {
+  print('Das ist Peter');
+  // added-line
+  print('Peter hat 4 Kinder');
+}
+```
+:::note
+Wenn wir nun aber anstatt `'Peter'` `'Peter Maier'` schreiben wollen,
+müssten wir den Code an 2 Stellen ändern. 
+:::
+
+### Variable erstellen
+Um das zu umgehen, können wir zunächst den Namen in einer **Variablen** zwischenspeichern, 
+also den Text einer **Variablen** zuweisen.
+Hier hat die **Variable** die Bezeichnung `name`und den **Datentyp** `String`.
+
+
+
+```dart
+void main() {
+  // added-line
+  String name = 'Peter Maier';
+  print('Das ist Peter');
+  print('Peter hat 4 Kinder');
+}
+```
+
+### Variable verwenden
+Nun müssen wir die **Variable** auch verwenden. 
+
+:::info
+Eine Variable `name` wird innerhalb eines Textes wie folgt verwendet<br />
+`'$name'`
+:::
+
+```dart
+void main() {
+  String name = 'Peter Maier';
+  // modified-line
+  print('Das ist $name');
+  // modified-line
+  print('$name hat 4 Kinder');
+}
+```
+:::info
+Die veränderten Codezeilen werden violett dargestellt.
+:::
+
+Das ergibt die folgende Ausgabe im Terminal:
+
+```bash
+Das ist Peter Maier
+Peter Maier hat 4 Kinder
+```
+
+### Variable aufsplitten
+
+Jetzt wollen wir die Variable `name`in 2 Variablen aufsplitten.<br />
+Aus `name` wird `firstName`für den Vornamen und `lastName` für den Nachnamen. Diese beiden
+Variablen verwenden wir in den `print()`Anweisungen.
+
+```dart
+void main() {
+  // removed-line
+  String name = 'Peter Maier';
+  // added-line
+  String firstName = 'Peter';
+  // added-line
+  String lastName = 'Maier';
+  // modified-line
+  print('Das ist $firstName $lastName');
+  // modified-line
+  print('$firstName hat 4 Kinder');
+}
+```
+
+Das führt zu folgender Ausgabe im Terminal:
+```bash
+Das ist Peter Maier
+Peter hat 4 Kinder
+```
+### Variablennamen
+
+Bei **Variablennamen** sollte immer klar sein, um was es sich bei dem zugeordneten
+Wert dreht.<br /> Auch ist es üblich die Namen der Variablen in englisch zu bezeichnen.<br />
+:::note
+Verwende immer nur englische Buchstaben und eventuell Zahlen am Ende. Der **Variablenname**
+fängt mit einem Kleinbuchstaben und eventuell einem vorangestellten `_` an.
+:::
+
+:::note
+Besteht der **Variablenname** aus mehreren Wörtern, beginne die Folgewörter mit einem Großbuchstaben.
+Wie in unserem Beispiel:<br />
+`firstName` oder `lastName`
+:::
+
+### Deklaration
+
+Wird einer Variablen beim Erstellen kein Wert zugewiesen, spricht man von **Deklaration**
+In folgendem Code ist es die Variable `childCount*` für die Anzahl der Kinder.
+
+```dart
+void main() {
+  // added-line
+  int childCount;
+  String firstName = 'Peter';
+  String lastName = 'Maier';
+  print('Das ist $firstName $lastName');
+  print('$firstName hat 4 Kinder');
+}
+```
+
+:::info
+Das Wort `Count` ist ein gängiges Suffix für Variablen, die eine Anzahl ausdrücken.
+:::
+
+### Initialisierung
+
+Wird einer Variablen ein Wert zugewiesen, spricht man von **Initialisierung**.
+
+In folgendem Cpde werden die Variablen `chilCount`, `firstName` und `lastName`
+initialisiert.
+
+```dart
+void main() {
+  int childCount;
+  // added-line
+  childCount = 4;
+  String firstName = 'Peter';
+  String lastName = 'Maier';
+  print('Das ist $firstName $lastName');
+  // modified-line
+  print('$firstName hat $childCount Kinder');
+}
+```
