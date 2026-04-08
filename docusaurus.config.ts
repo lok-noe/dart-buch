@@ -49,6 +49,10 @@ const config: Config = {
               path: '',                // URL-Pfad (z.B. /next/kapitel1)
             },
           },
+          admonitions: {
+            keywords: ['Notiz', 'Tipp', 'Info', 'Warnung', 'Gefahr'],
+            extendDefaults: true,
+          },
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
         },
