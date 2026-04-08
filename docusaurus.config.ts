@@ -7,7 +7,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'Dart Book',
   tagline: 'Dinosaurs are cool',
-  favicon: 'img/favicon.png',
+  favicon: 'img/buch-logo.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -66,7 +66,7 @@ const config: Config = {
 
   themeConfig: {
     // Replace with your project's social card
-    image: 'img/favicon.png',
+    image: 'img/buch-logo.png',
     colorMode: {
       respectPrefersColorScheme: true,
     },
@@ -74,7 +74,7 @@ const config: Config = {
       title: 'Dart Book',
       logo: {
         alt: 'My Site Logo',
-        src: 'img/favicon.png',
+        src: 'img/buch-logo.png',
       },
       items: [
         { type: 'docsVersionDropdown', position: 'right', dropdownActiveClassDisabled: true },
