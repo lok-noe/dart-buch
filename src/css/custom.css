@@ -4,9 +4,17 @@
  * work well for content-centric websites.
  */
 
+ @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+
 /* You can override the default Infima variables here. */
 :root {
---ifm-color-primary: #02569B; 
+  --ifm-font-family-base: 'Montserrat', sans-serif;
+  --ifm-heading-font-family: 'Montserrat', sans-serif;
+  /* Für den Code (Dart-Beispiele) */
+  --ifm-font-family-monospace: 'Fira Code', 'JetBrains Mono', 'Source Code Pro', monospace;
+  
+  --ifm-color-primary: #02569B; 
   --ifm-color-primary-dark: #024d8c;
   --ifm-color-primary-darker: #024984;
   --ifm-color-primary-darkest: #013c6d;
