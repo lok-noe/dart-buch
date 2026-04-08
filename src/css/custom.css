@@ -60,7 +60,7 @@
 
 code {
   color: var(--ifm-color-primary); /* Nutzt dein definiertes Flutter-Blau */
-  background-color: #cadef0; /* Ein ganz leichter blauer Schimmer im Hintergrund */
+  background-color: #e4e2e2; /* Ein ganz leichter blauer Schimmer im Hintergrund */
   padding: 0.2rem 0.4rem;
   border-radius: 4px;
 }
@@ -84,7 +84,7 @@ code {
 /* 2. Den inneren Block (der die Farbe hat) stylen */
 .prism-code {
   /* Hier setzen wir die Farbe fest, damit sie überall gleich ist */
-  background-color: #cadef0 !important; 
+  background-color: #e4e2e2 !important; 
   padding: 1.5rem !important;
   border-radius: 8px !important;
   margin: 0 !important;
