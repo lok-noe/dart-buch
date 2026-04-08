@@ -60,7 +60,7 @@
 
 code {
   color: var(--ifm-color-primary); /* Nutzt dein definiertes Flutter-Blau */
-  background-color: rgba(2, 86, 155, 0.1); /* Ein ganz leichter blauer Schimmer im Hintergrund */
+  background-color: #cadef0; /* Ein ganz leichter blauer Schimmer im Hintergrund */
   padding: 0.2rem 0.4rem;
   border-radius: 4px;
 }
@@ -69,4 +69,63 @@ code {
   display: inline-block;
   vertical-align: middle;
   margin: 0 4px; /* Ein bisschen Abstand links und rechts */
+}
+
+/* In deiner custom.css */
+
+/* 1. Den äußeren Container absolut neutral machen */
+.theme-code-block {
+  background-color: transparent !important; /* Entfernt den fremden Hintergrund */
+  border: none !important;                 /* Killt jeden Rahmen */
+  box-shadow: none !important;             /* Entfernt Schatten */
+  margin-bottom: 2rem;
+}
+
+/* 2. Den inneren Block (der die Farbe hat) stylen */
+.prism-code {
+  /* Hier setzen wir die Farbe fest, damit sie überall gleich ist */
+  background-color: #cadef0 !important; 
+  padding: 1.5rem !important;
+  border-radius: 8px !important;
+  margin: 0 !important;
+}
+
+/* 3. Falls du Titel benutzt (title="main.dart") */
+.theme-code-block-header {
+  background-color: #cac8c8 !important; /* Etwas heller für den Titel-Balken */
+  border: none !important;
+  margin-bottom: 0 !important;
+  padding: 0.5rem 1.5rem !important;
+  border-top-left-radius: 8px !important;
+  border-top-right-radius: 8px !important;
+}
+
+/* Wenn ein Titel da ist, müssen die unteren Ecken des Codes rund bleiben, 
+   aber die oberen Ecken beim Code-Teil flach werden */
+.theme-code-block-header + .prism-code {
+  border-top-left-radius: 0 !important;
+  border-top-right-radius: 0 !important;
+}
+
+/* --- Ionic-Style: Icons restlos entfernen --- */
+
+/* Versteckt das Icon-Gefäß und das SVG selbst */
+.admonition-heading span[class*='admonitionIcon'],
+.admonition-icon-svgr,
+.admonition-heading svg {
+  display: none !important;
+}
+
+/* Da das Icon weg ist, rücken wir den Text ganz nach links */
+.admonition-heading {
+  display: flex !important;
+  gap: 0 !important;
+}
+
+/* Den Titel (h5) perfekt ausrichten */
+.admonition-heading h5 {
+  margin-left: 0 !important;
+  text-transform: uppercase;
+  font-weight: 800;
+  font-size: 0.85rem;
 }
