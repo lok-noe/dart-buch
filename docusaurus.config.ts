@@ -71,7 +71,7 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'Dart Book',
+      title: 'Dart für Anfänger',
       logo: {
         alt: 'My Site Logo',
         src: 'img/buch-logo.png',
